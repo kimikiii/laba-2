@@ -30,7 +30,7 @@ void fillArrayRandom(int arr[N]) {
 }
 
 void fillArrayManual(int arr[N]) {
-    cout << "Введите " << N << " целых чисел (через пробел или Enter):\n"; // в скобочках иишно 
+    cout << "Введите " << N << " целых чисел (через пробел или Enter):\n"; 
     for (int i = 0; i < N; i++) {
         cin >> arr[i];
     }
@@ -38,7 +38,7 @@ void fillArrayManual(int arr[N]) {
 
 void printArray(const int arr[N]) {
     for (int i = 0; i < N; i++) {
-        cout << setw(4) << arr[i]; // красивый вывод == иишка 
+        cout << setw(4) << arr[i];
         if ((i + 1) % 10 == 0) cout << "\n";
     }
 }
@@ -99,7 +99,7 @@ void quickSort(int arr[N], int left, int right) {
     while (i <= j) {
         while (arr[i] < pivot) {
             i++;
-        } // не видно . стиль хуйня 
+        }
         while (arr[j] > pivot) {
             j--;
         }
